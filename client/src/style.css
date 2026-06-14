@@ -1,0 +1,320 @@
+ body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 10px 15px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: darkgreen;
+}
+
+
+.header {
+
+  position: relative;
+
+  background: linear-gradient(
+      90deg,
+      #0f3d2e,
+      #1f4d3a,
+      #0f3d2e
+  );
+
+  padding: 25px;
+
+  height: 120px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+.dashboard-title {
+
+  color: #f5d7a1;
+
+  font-size: 58px;
+
+  font-family: "Brush Script MT", cursive;
+
+  letter-spacing: 2px;
+
+  margin: 0;
+
+}
+
+.logout{
+
+  position:absolute;
+
+  right:30px;
+
+  top:28px;
+
+  background:#dc3545;
+
+  color:white;
+
+  padding:12px 25px;
+
+  font-size:18px;
+
+  font-weight:bold;
+
+  border:none;
+
+  border-radius:12px;
+
+  cursor:pointer;
+
+}
+.logout:hover{
+
+  background:#bb2d3b;
+
+}
+
+
+.dashboard-container {
+
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 50px;
+
+}
+
+
+.task-form {
+
+  width: 500px;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+  text-align: center;
+
+}
+
+
+.task-heading {
+
+  font-size: 38px;
+
+  color: #1f4d3a;
+
+  font-family: Georgia, serif;
+
+  margin-bottom: 30px;
+
+}
+
+
+.task-input {
+
+  width: 90%;
+
+  padding: 15px;
+
+  margin-bottom: 20px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #f4f4f4;
+
+  font-size: 18px;
+
+  outline: none;
+
+}
+
+
+.task-input:focus {
+
+  box-shadow: 0 0 8px #1f6f43;
+
+}
+
+
+.task-select {
+
+  width: 96%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #f4f4f4;
+
+  font-size: 18px;
+
+  margin-bottom: 25px;
+
+  outline: none;
+
+}
+
+
+.task-select:focus {
+
+  box-shadow: 0 0 8px #1f6f43;
+
+}
+
+
+.add-btn {
+
+  background: #1f6f43;
+
+  padding: 15px 40px;
+
+  border-radius: 30px;
+
+  font-size: 20px;
+
+  color: white;
+
+  border: none;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+
+.add-btn:hover {
+
+  background: #14532d;
+
+  transform: scale(1.05);
+
+}
+
+table {
+
+  width: 90%;
+
+  margin: 50px auto;
+
+  border-collapse: collapse;
+
+  background: white;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+
+th {
+
+  background: #1f4d3a;
+
+  color: white;
+
+  padding: 18px;
+
+  font-size: 22px;
+
+}
+
+
+td {
+
+  padding: 18px;
+
+  text-align: center;
+
+  font-size: 20px;
+
+}
+
+
+tr:nth-child(even) {
+
+  background: #f8f8f8;
+
+}
+
+
+tr:hover {
+
+  background: #eef7f1;
+
+}
+
+
+td button {
+
+  margin: 5px;
+
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+}
+
+
+td button:first-child {
+
+  background: #198754;
+
+}
+
+
+td button:last-child {
+
+  background: #dc3545;
+
+}
